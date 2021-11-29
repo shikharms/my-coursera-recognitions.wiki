@@ -1,4 +1,4 @@
-Welcome to the my-coursera-recognitions wiki!
+Welcome to the my coursera recognitions list. I have completed certification on all GCP services. Please click on below links to view details. Thanks.
 
 1) [Google Workspace Administration Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/LKFEXZMVRCJW)
 2) [Preparing for Google Cloud Certification: Cloud Data Engineer Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/HJDGSWPKQ7WN)
@@ -26,3 +26,7 @@ Welcome to the my-coursera-recognitions wiki!
 24) [From Data to Insights with Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/CPF7URQ7S8P6)
 25) [Networking in Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/ZE24DQGY6TEF)
 26) [Security in Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/RE49L94PNEXM)
+27) [Google Project Management: Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/SBA752QGZWDP)
+28) [Developing Applications with Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/57L97XFZCRHS)
+29) [Google IT Automation with Python Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/S28Y7H2NEFZB)
+30) [Implementing RPA with Cognitive Automation and Analytics Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/K5WBAR6W5AQ8)
