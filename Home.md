@@ -22,3 +22,7 @@ Welcome to the my-coursera-recognitions wiki!
 20) [Information​ ​Systems Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/2XV35YMGYFFK)
 21) [Architecting with Google Compute Engine Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/6TTL96AM2XL3)
 22) [Preparing for Google Cloud Certification: Cloud Security Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/C4PKUG9YMH2V)
+23) [Architecting with Google Kubernetes Engine Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/KYT2QYEARPX4)
+24) [From Data to Insights with Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/CPF7URQ7S8P6)
+25) [Networking in Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/ZE24DQGY6TEF)
+26) [Security in Google Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/RE49L94PNEXM)
