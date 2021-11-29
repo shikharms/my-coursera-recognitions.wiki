@@ -18,3 +18,7 @@ Welcome to the my-coursera-recognitions wiki!
 16) [Blockchain Revolution Specialization from INSEAD](https://www.coursera.org/account/accomplishments/specialization/certificate/ETQNN6SFBHUZ)
 17) [Digital Transformation Using AI/ML with Google Cloud Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/XCX49VA2W4SK)
 18) [Preparing for Google Cloud Certification: Cloud Network Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/CRRDYR92RPSJ)
+19) [Preparing for Google Cloud Certification: Cloud DevOps Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/AK34NNP48VCG)
+20) [Information​ ​Systems Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/2XV35YMGYFFK)
+21) [Architecting with Google Compute Engine Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/6TTL96AM2XL3)
+22) [Preparing for Google Cloud Certification: Cloud Security Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/C4PKUG9YMH2V)
