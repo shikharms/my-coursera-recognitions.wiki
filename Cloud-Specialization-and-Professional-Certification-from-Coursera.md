@@ -1,8 +1,8 @@
 Welcome to the my coursera recognitions list. I have completed certification on all GCP services. Please click on below links to view the details. Thanks.
 
 1) [Google Workspace Administration Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/LKFEXZMVRCJW)
-2) [Preparing for Google Cloud Certification: Cloud Data Engineer Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/HJDGSWPKQ7WN)
-3) [Installing and Managing Google Cloud’s Apigee API Platform for Private Cloud Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/7RJCBX4VNMHN)
+2) [Preparing for Google Cloud Certification: Cloud Data Engineer Specialization (https://www.coursera.org/account/accomplishments/specialization/A4MWYJ8EEETT)
+3) [Google Cloud Database Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/7RJCBX4VNMHN)
 4) [Architecting Hybrid Cloud Infrastructure with Anthos Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/UV2N5D4X8SN2)
 5) [Preparing for Google Cloud Certification: Cloud Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/G8K9AVXH53FX)
 6) [AWS Fundamentals Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/WDKZDH9J75ED)
