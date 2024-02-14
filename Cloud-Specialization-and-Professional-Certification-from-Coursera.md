@@ -2,7 +2,7 @@ Welcome to the my coursera recognitions list. I have completed certification on 
 
 1) [Google Workspace Administration Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/LKFEXZMVRCJW)
 2) [Google Cloud Certification: Cloud Data Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/A4MWYJ8EEETT)
-3) [Google Cloud Database Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/7RJCBX4VNMHN)
+3) [Google Cloud Database Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/A4MWYJ8EEETT)
 4) [Architecting Hybrid Cloud Infrastructure with Anthos Specialization]( https://www.coursera.org/account/accomplishments/specialization/certificate/UV2N5D4X8SN2)
 5) [Preparing for Google Cloud Certification: Cloud Engineer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/G8K9AVXH53FX)
 6) [AWS Fundamentals Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/WDKZDH9J75ED)
